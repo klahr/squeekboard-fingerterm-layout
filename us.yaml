@@ -1,0 +1,102 @@
+---
+outlines:
+    default:   { width: 32, height: 34 }
+    action:    { width: 32, height: 34 }
+    altline:   { width: 32, height: 34 }
+    spaceline: { width: 64, height: 34 }
+
+views:
+    base:
+        - "Esc > | ! \" \' _ = / *  BackSpace"
+        - "Tab 1 2 3 4 5 6 7 8 9 0"
+        - "q w e r t y u i o p Return"
+        - "a s d f g h j k l : PgUp"
+        - "Shift_L z x c v b n m ; Up PgDn"
+        - "preferences Ctrl Alt - , space . Left Down Right"
+    upper:
+        - "Esc < & ? $ ` @ ~ \\ Del BackSpace"
+        - "Tab + ^ # % ( ) [ ] { }"
+        - "Q W E R T Y U I O P Return"
+        - "A S D F G H J K L : Home"
+        - "Shift_L Z X C V B N M ; Up End"
+        - "preferences Ctrl Alt - , space  . Left Down Right"
+
+buttons:
+    Shift_L:
+        action:
+            locking:
+                lock_view: "upper"
+                unlock_view: "base"
+        outline: "altline"
+        icon: "key-shift"
+    BackSpace:
+        outline: "altline"
+        icon: "edit-clear-symbolic"
+        action: erase
+    preferences:
+        action: "show_prefs"
+        outline: "altline"
+        icon: "keyboard-mode-symbolic"
+    period:
+        outline: "altline"
+        text: "."
+    space:
+        outline: "spaceline"
+        text: " "
+    Return:
+        icon: "key-enter"
+        keysym: "Return"
+    colon:
+        text: ":"
+    Esc:
+        outline: "action"
+        keysym: "Escape"
+        label: "esc"
+    Tab:
+        outline: "altline"
+        keysym: "Tab"
+        label: "↹"
+    Del:
+        outline: "action"
+        keysym: "Delete"
+        label: "del"
+    Home:
+        outline: "action"
+        keysym: "Home"
+        label: "hom"
+    End:
+        outline: "action"
+        keysym: "End"
+        label: "end"
+    PgUp:
+        outline: "action"
+        keysym: "Page_Up"
+        label: "up"
+    PgDn:
+        outline: "action"
+        keysym: "Page_Down"
+        label: "dn"
+    Up:
+        label: "⬆"
+        outline: "altline"
+        keysym: "Up"
+    Left:
+        label: "⬅"
+        outline: "altline"
+        keysym: "Left"
+    Down:
+        label: "⬇"
+        outline: "altline"
+        keysym: "Down"
+    Right:
+        label: "➡"
+        outline: "altline"
+        keysym: "Right"
+    Ctrl:
+        modifier: "Control"
+        outline: "action"
+        label: "ctrl"
+    Alt:
+        modifier: "Alt"
+        outline: "action"
+        label: "alt"
