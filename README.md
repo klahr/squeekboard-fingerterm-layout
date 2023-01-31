@@ -7,7 +7,7 @@
 - [License](#license)
 
 ## Background
-This terminal layout for Phosh resembles the Fingerterm layout in Sailfish OS.
+This terminal layout for [Squeekboard](https://github.com/droidian/squeekboard) resembles the [Fingerterm](https://github.com/Lourens-Rich/fingerterm) layout in [Sailfish OS](https://sailfishos.org/).
 
 ## Install
 Copy `us.yaml` to `~/.local/share/squeekboard/keyboards/terminal/`.
