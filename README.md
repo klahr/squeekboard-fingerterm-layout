@@ -17,7 +17,7 @@ This terminal layout for [Squeekboard](https://github.com/droidian/squeekboard) 
 Copy `us.yaml` to `~/.local/share/squeekboard/keyboards/terminal/`.
 
 ## Maintainers
-[@klahr](https://sr.ht/~klahr)
+[@klahr](https://github.com/klahr)
 
 ## License
 [MIT](LICENSE)
